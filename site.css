@@ -13,3 +13,20 @@ nav a[aria-current="page"]{color:#17646e;text-decoration:underline;text-decorati
 .site-footer{padding:1.25rem 0;background:#102a43;color:#e5f4f7}.site-footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 main{min-height:calc(100vh - 140px)}.news{list-style:none;padding:0;margin:0}.news li{padding:.7rem 0;border-bottom:1px solid #dce5e9;display:grid;grid-template-columns:5.5rem 1fr;gap:1rem}.news time{color:#365d71;font-size:.9rem}.shortcut-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px}.shortcut{display:block;text-decoration:none;padding:1.15rem}.shortcut:hover{border-color:#276b76}.shortcut p{margin:0;color:#365d71;font-size:.94rem}.shortcut h3{font-size:1.12rem}
 #contact{background:#f2f6f8;color:#152b43}#contact .kind{color:#276b76}
+
+/* The shared menu has its own row so the bilingual labels can wrap. */
+header .wrap { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:.25rem 1rem; padding-block:.65rem; }
+header .wrap .brand { grid-column:1; grid-row:1; padding-right:0; }
+header .wrap .language-switch { position:static; grid-column:3; grid-row:1; justify-self:end; }
+header .wrap nav { grid-column:1 / -1; grid-row:2; margin:0; gap:.25rem 1.25rem; }
+header .wrap nav a { padding-block:.2rem; }
+header .wrap .home-visit-counter { grid-column:2; grid-row:1; justify-self:end; margin:0; }
+.portal-tiles .portal-career { grid-column:auto; }
+.portal-awards { background:linear-gradient(145deg,#17344f,#29677b); }
+.portal-skills { background:repeating-linear-gradient(125deg,transparent 0 19px,#ffffff14 20px 21px),linear-gradient(155deg,#213a70,#2b6182); }
+.portal-certifications { background:radial-gradient(ellipse at 100% 110%,#396f94 0 35%,transparent 36%),linear-gradient(135deg,#16324e,#285776); }
+@media (min-width:801px) { html:root { scroll-padding-top:8rem; } }
+@media (max-width:560px) {
+  header .wrap nav { column-gap:.8rem; }
+  header .wrap .home-visit-counter { grid-column:1 / -1; grid-row:3; justify-self:start; }
+}

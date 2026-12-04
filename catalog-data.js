@@ -82,85 +82,85 @@ const portfolioEntries = {
       "title": "AIT2026 국제학술대회",
       "meta": "2026.01.12 · Best Paper Award · KIIS 학회",
       "body": "<p class=\"meta\">2026.01.12 · Best Paper Award · KIIS 학회</p><p>차량 손상 분할 및 견적 예측 연구를 제1저자로 구두 발표했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-paper": {
       "title": "미래모빌리티학과 학술대회",
       "meta": "2025.11.28 · 장려논문상 · 고려대학교 세종 SW중심사업단",
       "body": "<p class=\"meta\">2025.11.28 · 장려논문상 · 고려대학교 세종 SW중심사업단</p><p>CarPick 파이프라인을 고도화해 학과 학술대회에 논문을 제출하고 구두 발표했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "capstone": {
       "title": "기업연계형 캡스톤 디자인 경진대회",
       "meta": "2025.11.26 · 최우수상 · 고려대학교 세종 SW중심사업단",
       "body": "<p class=\"meta\">2025.11.26 · 최우수상 · 고려대학교 세종 SW중심사업단</p><p>CarPick의 손상 분할·수리비 예측 파이프라인과 모바일 웹 데모로 수상했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "dsc-ai": {
       "title": "DSC 공유대학 생성형 AI 분석 경진대회",
       "meta": "2025.01.13 · 최우수상 · DSC 공유대학",
       "body": "<p class=\"meta\">2025.01.13 · 최우수상 · DSC 공유대학</p><p>Python·Power BI로 대전시 교통약자 이동 수요를 분석했습니다. 서구의 장애인 인구 집중도 28.63%와 콜택시 약 714대 증차 필요성을 분석 결과로 제시하고, 차고지 입지와 저상버스 노선을 제안했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-big-data": {
       "title": "2024 모빌리티 빅데이터 활용 공모전",
       "meta": "2025.01.13 · 우수상 · 세종SW중심대학사업단",
       "body": "<p class=\"meta\">2025.01.13 · 우수상 · 세종SW중심대학사업단</p><p>세종시 버스 승하차 기록과 정류장 GPS로 수요 거점 15곳을 선정했습니다. OpenStreetMap 도로망과 TSP로 지하철 순환 노선을 설계하고 Folium으로 시각화했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "expert-lectures": {
       "title": "전문가특강 프로그램 우수학생 선발",
       "meta": "2025.01.03 · 최우수상 · 세종SW중심대학사업단",
       "body": "<p class=\"meta\">2025.01.03 · 최우수상 · 세종SW중심대학사업단</p><p>모빌리티·SW 전문가 특강의 교육 효과와 전공 과정 연계성을 분석하고 프로그램 개선안을 담은 보고서를 작성했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-driving": {
       "title": "2024 미래모빌리티 자율주행 경진대회",
       "meta": "2024.12.11 · 우수상(2위) · 고려대학교 세종캠퍼스 대학혁신사업단",
       "body": "<p class=\"meta\">2024.12.11 · 우수상(2위) · 고려대학교 세종캠퍼스 대학혁신사업단</p><p>WEGO LIMO에서 2D LiDAR 지도를 만들고 카메라 신호등·QR 인식 결과에 따라 YAML 웨이포인트를 선택해 주차까지 완주했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-hub": {
       "title": "2024 미래모빌리티 허브 아이디어 공모전",
       "meta": "2024.09.26 · 우수상 · 모빌리티 ICT 사업본부 자율주행시스템사업단",
       "body": "<p class=\"meta\">2024.09.26 · 우수상 · 모빌리티 ICT 사업본부 자율주행시스템사업단</p><p>공공시설 응급 대응 로봇 ResQ를 기획했습니다. AED 전달과 화상 CPR 안내, 열화상·연기 감지와 대피 안내를 LiDAR SLAM 및 다중 로봇 관제와 연결했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "abc-excellence": {
       "title": "ABC 부트캠프 우수참여자",
       "meta": "2024.08.29 · 우수 수료 · 유클리드소프트·고용노동부·대한상공회의소",
       "body": "<p class=\"meta\">2024.08.29 · 우수 수료 · 유클리드소프트·고용노동부·대한상공회의소</p><p>4기 데이터탐험가 과정에서 데이터 정제·시각화, 예측·분류 프로젝트를 수행해 우수참여자로 선정됐습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-research": {
       "title": "미래모빌리티 리서치 아이디어 공모전",
       "meta": "2024.05.21 · 최우수상 · 모빌리티 ICT 사업본부 자율주행시스템사업단",
       "body": "<p class=\"meta\">2024.05.21 · 최우수상 · 모빌리티 ICT 사업본부 자율주행시스템사업단</p><p>기존 차량에 센서를 탈부착하는 자율주행 전환 방식을 제안했습니다. RTK-GNSS·INS 조향, 운전자 모니터링, 사각지대 감지, 사고 경고와 OTA 업데이트 구조를 설계했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "hannam-review": {
       "title": "한남 특성화 모니터링단",
       "meta": "2024.02.06 · 최우수상 · 한남대학교",
       "body": "<p class=\"meta\">2024.02.06 · 최우수상 · 한남대학교</p><p>SW 교육과 실습 환경을 점검하고 팀 구성부터 피칭까지 8주 과정의 크로스협업 아이디어 경진대회를 기획했습니다. 예산 742만 원과 홍보 계획을 제안했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "daejeon-startup": {
       "title": "대전지역사회 문제해결형 창업아이디어 공모전",
       "meta": "2023.11.21 · 우수상 · 대전권 대학연합 산학협력 협의체",
       "body": "<p class=\"meta\">2023.11.21 · 우수상 · 대전권 대학연합 산학협력 협의체</p><p>Cozy Link를 기획해 스마트폰 GPS와 교통신호기를 연동하고 고령 보행자의 속도에 맞춰 횡단 시간을 연장하는 방식을 제안했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "onestop-award": {
       "title": "One-Stop 한남커리어 내비게이션 로드맵 공모전",
       "meta": "2023.10.26 · 우수상 · 한남대학교",
       "body": "<p class=\"meta\">2023.10.26 · 우수상 · 한남대학교</p><p>교수·현직자 인터뷰와 SWOT 분석을 바탕으로 AI PM 직무에 필요한 기술·사업·UX 역량과 학부 4개년 실행 계획을 설계했습니다.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "convergence-essay": {
       "title": "융합교육과정 수기 공모전",
       "meta": "[공식 수상 명칭·날짜 확인]",
       "body": "<p class=\"meta\">[공식 수상 명칭·날짜 확인]</p><p>융합교육과정 수기 관련 수상 이력.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "activity-group-1-1": {
       "title": "필드로봇실험실 학부연구생",
@@ -705,7 +705,7 @@ const portfolioEntries = {
     "hannam-courses-2": {
       "title": "2023.09.18–10.16 · One-Stop 한남커리어 내비게이션 로드맵 공모전 과정 수료. 10월 26일 본선입상 · 취업지원팀",
       "meta": "교육기간 기준 · 수료증 발급일 2023.12.14",
-      "body": "<p>한남대학교 · 2023년 진로·취업·SW 프로그램</p><p>2023.09.18–10.16 · One-Stop 한남커리어 내비게이션 로드맵 공모전 과정 수료. 10월 26일 본선입상 · 취업지원팀 · <a href=\"activities.html#onestop-award\">수상 내역 보기</a></p>",
+      "body": "<p>한남대학교 · 2023년 진로·취업·SW 프로그램</p><p>2023.09.18–10.16 · One-Stop 한남커리어 내비게이션 로드맵 공모전 과정 수료. 10월 26일 본선입상 · 취업지원팀 · <a href=\"awards.html#onestop-award\">수상 내역 보기</a></p>",
       "category": "activities"
     },
     "hannam-courses-3": {
@@ -730,61 +730,61 @@ const portfolioEntries = {
       "title": "프로그래밍·설계",
       "meta": "기초 및 사용 경험",
       "body": "<article class=\"row\"><h3>프로그래밍·설계</h3><p class=\"meta\">기초 및 사용 경험</p><p>Python · SolidWorks 기초. C/C++ 초급(2년), CATIA 초급(1년). Python은 프로젝트, 수업, 멘토링에서 사용했습니다(6년).</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "skill-2": {
       "title": "로봇·AI 개발 환경",
       "meta": "프로젝트 사용 경험",
       "body": "<article class=\"row\"><h3>로봇·AI 개발 환경</h3><p class=\"meta\">프로젝트 사용 경험</p><p>ROS 2, PyTorch/Detectron2, Ubuntu 각 2년. NVIDIA Isaac Sim 입문(1년), AWS 초급(1년). Excel·PowerPoint·Word 사용 경험 10년 이상.</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "skill-3": {
       "title": "외국어",
       "meta": "영어 · 일본어",
       "body": "<article class=\"row\"><h3>외국어</h3><p class=\"meta\">영어 · 일본어</p><p>TOEIC Speaking Intermediate Mid 3(IM3), 130/200점 (2026.09.03 응시). 일본어 회화·독해 Basic, 작문 Beginner.</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
       "meta": "Amazon Web Services · 2025.12",
       "body": "<ul><li>AWS Certified AI Practitioner · Amazon Web Services · 2025.12</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-2": {
       "title": "초경량비행장치 조종자",
       "meta": "국토교통부 · 2025.02",
       "body": "<ul><li>초경량비행장치 조종자 · 국토교통부 · 2025.02</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-3": {
       "title": "ADsP 데이터분석준전문가",
       "meta": "한국데이터산업진흥원 · 2024.09",
       "body": "<ul><li>ADsP 데이터분석준전문가 · 한국데이터산업진흥원 · 2024.09</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-4": {
       "title": "DSAC 3급(프로그래머)",
       "meta": "한국생산성본부 · 2024.06",
       "body": "<ul><li>DSAC 3급(프로그래머) · 한국생산성본부 · 2024.06</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-5": {
       "title": "자동차운전면허 1종 보통",
       "meta": "대전지방경찰청 · 2020.09",
       "body": "<ul><li>자동차운전면허 1종 보통 · 대전지방경찰청 · 2020.09</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-6": {
       "title": "딥러닝의 기초",
       "meta": "2024.08.09 발급",
       "body": "<ul><li>딥러닝의 기초 · 2024.08.09 발급 · <a href=\"https://learn.nvidia.com/certificates?id=5aS7EumiTbmx3v4xwE2s0A\">인증서 확인</a></li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-7": {
       "title": "트랜스포머 기반 자연어 처리 애플리케이션 구축",
       "meta": "2024.08.12 발급",
       "body": "<ul><li>트랜스포머 기반 자연어 처리 애플리케이션 구축 · 2024.08.12 발급 · <a href=\"https://learn.nvidia.com/certificates?id=sC9zfEGERgeaZADG6H4T-w\">인증서 확인</a></li></ul>",
-      "category": "activities"
+      "category": "certifications"
     }
   },
   "en": {
@@ -870,85 +870,85 @@ const portfolioEntries = {
       "title": "AIT2026 International Conference",
       "meta": "Jan 12, 2026 · Best Paper Award · KIIS",
       "body": "<p class=\"meta\">Jan 12, 2026 · Best Paper Award · KIIS</p><p>Gave a first-author oral presentation on vehicle damage segmentation and repair cost prediction.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-paper": {
       "title": "Mobility Science and Engineering Conference",
       "meta": "Nov 28, 2025 · Honorable Mention for Paper · Korea University Sejong SW-Centered University Program",
       "body": "<p class=\"meta\">Nov 28, 2025 · Honorable Mention for Paper · Korea University Sejong SW-Centered University Program</p><p>Refined the CarPick pipeline and submitted and presented a paper at the departmental conference.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "capstone": {
       "title": "Industry-Linked Capstone Design Competition",
       "meta": "Nov 26, 2025 · Top Prize · Korea University Sejong SW-Centered University Program",
       "body": "<p class=\"meta\">Nov 26, 2025 · Top Prize · Korea University Sejong SW-Centered University Program</p><p>Recognized for CarPick’s damage segmentation, repair estimation pipeline, and mobile web demo.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "dsc-ai": {
       "title": "DSC Shared University Generative AI Analysis Competition",
       "meta": "Jan 13, 2025 · Top Prize · DSC Shared University",
       "body": "<p class=\"meta\">Jan 13, 2025 · Top Prize · DSC Shared University</p><p>Analyzed accessible transport demand in Daejeon using Python and Power BI. The analysis found 28.63% of the population with disabilities in Seo-gu and estimated a need for about 714 more accessible taxis. Proposed depot locations and low-floor bus routes.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-big-data": {
       "title": "2024 Mobility Big Data Competition",
       "meta": "Jan 13, 2025 · Excellence Award · Sejong SW-Centered University Program",
       "body": "<p class=\"meta\">Jan 13, 2025 · Excellence Award · Sejong SW-Centered University Program</p><p>Identified 15 demand hubs from Sejong bus ridership and stop GPS data, designed a circular subway route with OpenStreetMap and TSP, and visualized it with Folium.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "expert-lectures": {
       "title": "Outstanding Participant in the Expert Lecture Program",
       "meta": "Jan 3, 2025 · Top Prize · Sejong SW-Centered University Program",
       "body": "<p class=\"meta\">Jan 3, 2025 · Top Prize · Sejong SW-Centered University Program</p><p>Evaluated mobility and software lectures against the degree curriculum and proposed program improvements in a report.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-driving": {
       "title": "2024 Future Mobility Autonomous Driving Competition",
       "meta": "Dec 11, 2024 · Excellence Award (Second Place) · Korea University Sejong Campus University Innovation Program",
       "body": "<p class=\"meta\">Dec 11, 2024 · Excellence Award (Second Place) · Korea University Sejong Campus University Innovation Program</p><p>Mapped the course with 2D LiDAR on WEGO LIMO and selected YAML waypoints using signal and QR detection. Completed the run through final parking.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-hub": {
       "title": "2024 Future Mobility Hub Ideas Competition",
       "meta": "Sep 26, 2024 · Excellence Award · Mobility ICT Autonomous Driving Systems Program",
       "body": "<p class=\"meta\">Sep 26, 2024 · Excellence Award · Mobility ICT Autonomous Driving Systems Program</p><p>Proposed ResQ, a public facility response robot integrating AED delivery, CPR video guidance, thermal and smoke detection, and evacuation guidance with LiDAR SLAM and fleet monitoring.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "abc-excellence": {
       "title": "Outstanding Participant, ABC Bootcamp",
       "meta": "Aug 29, 2024 · Outstanding Completion · EuclidSoft, Ministry of Employment and Labor, and Korea Chamber of Commerce and Industry",
       "body": "<p class=\"meta\">Aug 29, 2024 · Outstanding Completion · EuclidSoft, Ministry of Employment and Labor, and Korea Chamber of Commerce and Industry</p><p>Recognized in the fourth Data Explorer cohort for projects in data cleaning, visualization, prediction, and classification.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "mobility-research": {
       "title": "Future Mobility Research Ideas Competition",
       "meta": "May 21, 2024 · Top Prize · Mobility ICT Autonomous Driving Systems Program",
       "body": "<p class=\"meta\">May 21, 2024 · Top Prize · Mobility ICT Autonomous Driving Systems Program</p><p>Proposed an autonomous driving retrofit with removable sensors. Designed RTK-GNSS and INS steering, driver monitoring, blind spot detection, incident warnings, and OTA updates.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "hannam-review": {
       "title": "Hannam Specialization Program Review Team",
       "meta": "Feb 6, 2024 · Top Prize · Hannam University",
       "body": "<p class=\"meta\">Feb 6, 2024 · Top Prize · Hannam University</p><p>Reviewed software education and lab facilities and designed an eight-week cross-disciplinary ideas competition from team formation to pitching. Proposed a KRW 7.42 million budget and promotion plan.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "daejeon-startup": {
       "title": "Daejeon Community Problem-Solving Startup Ideas Competition",
       "meta": "Nov 21, 2023 · Excellence Award · Daejeon Regional University–Industry Council",
       "body": "<p class=\"meta\">Nov 21, 2023 · Excellence Award · Daejeon Regional University–Industry Council</p><p>Proposed Cozy Link, which connects smartphone GPS and traffic signals to extend pedestrian crossing time based on older pedestrians’ walking speeds.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "onestop-award": {
       "title": "One-Stop Hannam Career Navigation Roadmap Competition",
       "meta": "Oct 26, 2023 · Excellence Award · Hannam University",
       "body": "<p class=\"meta\">Oct 26, 2023 · Excellence Award · Hannam University</p><p>Used interviews and SWOT analysis to identify technology, business, and UX skills for AI product management and develop a four-year undergraduate plan.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "convergence-essay": {
       "title": "Interdisciplinary Education Essay Competition",
       "meta": "[Official award name and date to be confirmed]",
       "body": "<p class=\"meta\">[Official award name and date to be confirmed]</p><p>Recognized in the interdisciplinary education essay competition.</p>",
-      "category": "activities"
+      "category": "awards"
     },
     "activity-group-1-1": {
       "title": "Undergraduate Researcher, Field Robotics Lab",
@@ -1493,7 +1493,7 @@ const portfolioEntries = {
     "hannam-courses-2": {
       "title": "Sep 18–Oct 16, 2023 · One-Stop Hannam Career Navigation Roadmap Competition program completed. Recognized in the Oct 26 final · Career Services",
       "meta": "Dates reflect attendance. Certificates issued Dec 14, 2023.",
-      "body": "<p>Hannam University · 2023 Career, Employment, and Software Programs</p><p>Sep 18–Oct 16, 2023 · One-Stop Hannam Career Navigation Roadmap Competition program completed. Recognized in the Oct 26 final · Career Services · <a href=\"activities-en.html#onestop-award\">View award</a></p>",
+      "body": "<p>Hannam University · 2023 Career, Employment, and Software Programs</p><p>Sep 18–Oct 16, 2023 · One-Stop Hannam Career Navigation Roadmap Competition program completed. Recognized in the Oct 26 final · Career Services · <a href=\"awards-en.html#onestop-award\">View award</a></p>",
       "category": "activities"
     },
     "hannam-courses-3": {
@@ -1518,61 +1518,61 @@ const portfolioEntries = {
       "title": "Programming and Design",
       "meta": "Foundations and practical experience",
       "body": "<article class=\"row\"><h3>Programming and Design</h3><p class=\"meta\">Foundations and practical experience</p><p>Foundational knowledge of Python and SolidWorks. Beginner C/C++ (two years) and CATIA (one year). Used Python in projects, coursework, and mentoring for six years.</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "skill-2": {
       "title": "Robotics and AI Development",
       "meta": "Project experience",
       "body": "<article class=\"row\"><h3>Robotics and AI Development</h3><p class=\"meta\">Project experience</p><p>Two years each with ROS 2, PyTorch/Detectron2, and Ubuntu. Introductory Isaac Sim and beginner AWS (one year each). Over ten years with Excel, PowerPoint, and Word.</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "skill-3": {
       "title": "Languages",
       "meta": "English and Japanese",
       "body": "<article class=\"row\"><h3>Languages</h3><p class=\"meta\">English and Japanese</p><p>TOEIC Speaking IM3, 130/200 (Sep 3, 2026). Japanese: basic conversation and reading, beginner writing.</p></article>",
-      "category": "activities"
+      "category": "skills"
     },
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
       "meta": "Amazon Web Services · 2025.12",
       "body": "<ul><li>AWS Certified AI Practitioner · Amazon Web Services · 2025.12</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-2": {
       "title": "Ultralight Aircraft Operator",
       "meta": "Ministry of Land, Infrastructure and Transport · Feb 2025",
       "body": "<ul><li>Ultralight Aircraft Operator · Ministry of Land, Infrastructure and Transport · Feb 2025</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-3": {
       "title": "ADsP Associate Data Analytics Professional",
       "meta": "Korea Data Agency · Sep 2024",
       "body": "<ul><li>ADsP Associate Data Analytics Professional · Korea Data Agency · Sep 2024</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-4": {
       "title": "DSAC Level 3 (Programmer)",
       "meta": "Korea Productivity Center · Jun 2024",
       "body": "<ul><li>DSAC Level 3 (Programmer) · Korea Productivity Center · Jun 2024</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-5": {
       "title": "Class 1 Ordinary Driver’s License",
       "meta": "Daejeon Metropolitan Police Agency · Sep 2020",
       "body": "<ul><li>Class 1 Ordinary Driver’s License · Daejeon Metropolitan Police Agency · Sep 2020</li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-6": {
       "title": "Fundamentals of Deep Learning",
       "meta": "Issued Aug 9, 2024",
       "body": "<ul><li>Fundamentals of Deep Learning · Issued Aug 9, 2024 · <a href=\"https://learn.nvidia.com/certificates?id=5aS7EumiTbmx3v4xwE2s0A\">Verify certificate</a></li></ul>",
-      "category": "activities"
+      "category": "certifications"
     },
     "certificate-7": {
       "title": "Building Transformer-Based Natural Language Processing Applications",
       "meta": "Issued Aug 12, 2024",
       "body": "<ul><li>Building Transformer-Based Natural Language Processing Applications · Issued Aug 12, 2024 · <a href=\"https://learn.nvidia.com/certificates?id=sC9zfEGERgeaZADG6H4T-w\">Verify certificate</a></li></ul>",
-      "category": "activities"
+      "category": "certifications"
     }
   }
 };
