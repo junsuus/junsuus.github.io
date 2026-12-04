@@ -1,11 +1,11 @@
 (() => {
-  if (location.hostname !== 'junsuus.github.io' ||
-      !location.pathname.startsWith('/junsu.github.io/')) return;
+  if (location.hostname !== 'junsuus.github.io') return;
 
   const counter = document.getElementById('home-visit-counter');
   const sessionKey = 'junsu-portfolio-visit-v2';
   const api = 'https://hitscounter.dev/api/';
   const params = new URLSearchParams({
+    // Keep the original counter key so the address change preserves visit history.
     url: 'https://junsuus.github.io/junsu.github.io/?metric=site-visits',
     tz: 'Asia/Seoul',
     output: 'json'
