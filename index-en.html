@@ -47,13 +47,13 @@
 </style><style>
 .home-visit-counter { display:flex; align-items:center; gap:.4rem; color:#365d71; font-size:.78rem; white-space:nowrap; }
 .home-visit-counter[hidden] { display:none; }
-.home-visit-counter img { height:20px; width:auto; }
+.home-visit-counter strong { font-variant-numeric:tabular-nums; color:#184f60; }
 @media(max-width:980px) { .home-visit-counter { margin-top:.4rem; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#home">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="index-en.html"><span class="mark">JA</span> Junsu Ahn</a><nav aria-label="Main menu"><a aria-current="page" href="index-en.html">Home</a><a href="about-en.html">Profile &amp; Experience</a><a href="projects-en.html">Projects</a><a href="research-en.html">Research &amp; Patent</a><a href="activities-en.html">Activities</a><a href="contact-en.html">Contact</a></nav><div class="home-visit-counter" id="home-visit-counter" hidden><span>Visits · Today / Total</span><img alt="Home visits, today and total" height="20" referrerpolicy="no-referrer" data-counter-src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fjunsuus.github.io%2Fjunsu.github.io%2F&amp;label=&amp;icon=github&amp;color=%23184f60&amp;message=&amp;style=flat&amp;tz=Asia%2FSeoul"></div><div aria-label="Language" class="language-switch"><a href="index.html" hreflang="ko" lang="ko">한국어</a><span aria-current="true" lang="en">English</span></div></div></header>
+<header><div class="wrap"><a class="brand" href="index-en.html"><span class="mark">JA</span> Junsu Ahn</a><nav aria-label="Main menu"><a aria-current="page" href="index-en.html">Home</a><a href="about-en.html">Profile &amp; Experience</a><a href="projects-en.html">Projects</a><a href="research-en.html">Research &amp; Patent</a><a href="activities-en.html">Activities</a><a href="contact-en.html">Contact</a></nav><div class="home-visit-counter" id="home-visit-counter" hidden>Today <strong data-count-today></strong><span aria-hidden="true">·</span>Total <strong data-count-total></strong></div><div aria-label="Language" class="language-switch"><a href="index.html" hreflang="ko" lang="ko">한국어</a><span aria-current="true" lang="en">English</span></div></div></header>
 <main>
 <section aria-labelledby="home-name" class="home-intro" id="home">
 <div class="wrap home-profile">
@@ -125,13 +125,7 @@ if (Object.hasOwn(legacyPages, anchor) && legacyPages[anchor] !== 'index-en.html
   location.replace(legacyPages[anchor] + location.hash);
 }
 </script>
-<script>
-if (location.hostname === 'junsuus.github.io') {
-  const counter = document.getElementById('home-visit-counter');
-  const badge = counter.querySelector('img');
-  badge.addEventListener('load', () => { counter.hidden = false; }, {once: true});
-  badge.src = badge.dataset.counterSrc;
-}
-</script>
+
+<script src="visit-counter.js" defer></script>
 </body>
 </html>
