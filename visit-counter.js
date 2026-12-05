@@ -51,3 +51,118 @@
     // Keep the page usable if the external counter is unavailable.
   });
 })();
+
+(() => {
+  if (location.hostname !== 'junsuus.github.io') return;
+
+  const measurementId = 'G-94GTR130C0';
+  const consentKey = 'portfolio-analytics-consent';
+  const disableKey = 'ga-disable-' + measurementId;
+  const isEnglish = document.documentElement.lang === 'en';
+  const copy = isEnglish ? {
+    settings: 'Analytics preferences',
+    notice: 'With your permission, this site uses Google Analytics to measure visits and where they come from. Google Signals can report aggregated age ranges and gender using site analytics cookies and Google identifiers. You can change your choice here at any time.',
+    privacy: 'How Google uses this data',
+    allow: 'Allow analytics',
+    refuse: 'Decline analytics'
+  } : {
+    settings: '방문 통계 설정',
+    notice: '동의하시면 Google Analytics로 방문과 유입 경로를 집계합니다. Google 신호 데이터는 이 사이트의 분석 쿠키와 Google 식별자를 사용해 연령대·성별을 집계할 수 있습니다. 이 설정에서 언제든 동의를 변경할 수 있습니다.',
+    privacy: 'Google의 데이터 사용 안내',
+    allow: '통계 수집 허용',
+    refuse: '통계 수집 거부'
+  };
+
+  const denied = {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  };
+  let choice = null;
+  try {
+    choice = localStorage.getItem(consentKey);
+  } catch {
+    // The current page can still honor an explicit choice.
+  }
+  window[disableKey] = choice !== 'granted';
+  let tagLoaded = false;
+
+  const footer = document.querySelector('.site-footer .wrap');
+  const settings = document.createElement('button');
+  settings.setAttribute('aria-controls', 'analytics-preferences');
+  (footer || document.body).append(settings);
+
+  const panel = document.createElement('aside');
+  panel.id = 'analytics-preferences';
+  panel.setAttribute('aria-label', copy.settings);
+  panel.style.cssText = 'position:fixed;inset:auto 1rem 1rem auto;z-index:10;box-sizing:border-box;max-width:min(29rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;padding:1rem;background:#fff;color:#10283e;border:1px solid #b3c8d8;border-radius:.5rem;box-shadow:0 .25rem 1rem #10283e33;font:inherit;';
+  const notice = document.createElement('p');
+  notice.style.margin = '0 0 .5rem';
+  notice.textContent = copy.notice;
+  const privacy = document.createElement('a');
+  privacy.href = 'https://policies.google.com/technologies/partner-sites';
+  privacy.target = '_blank';
+  privacy.rel = 'noopener noreferrer';
+  privacy.textContent = copy.privacy;
+  const actions = document.createElement('div');
+  actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem;';
+  const allow = document.createElement('button');
+  const refuse = document.createElement('button');
+  for (const [button, label] of [[settings, copy.settings], [allow, copy.allow], [refuse, copy.refuse]]) {
+    button.type = 'button';
+    button.textContent = label;
+    button.style.cssText = 'font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;padding:.3rem .55rem;cursor:pointer;';
+  }
+  actions.append(allow, refuse);
+  panel.append(notice, privacy, actions);
+  document.body.append(panel);
+
+  function showSettings(visible) {
+    panel.hidden = !visible;
+    settings.setAttribute('aria-expanded', String(visible));
+  }
+
+  function gtag() { window.dataLayer.push(arguments); }
+
+  function loadAnalytics() {
+    window[disableKey] = false;
+    window.dataLayer = window.dataLayer || [];
+    if (!tagLoaded) gtag('consent', 'default', denied);
+    gtag('consent', 'update', { ...denied, analytics_storage: 'granted', ad_storage: 'granted' });
+    if (tagLoaded) return;
+    tagLoaded = true;
+    gtag('js', new Date());
+    gtag('config', measurementId, { allow_ad_personalization_signals: false });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.append(tag);
+  }
+
+  function saveChoice(next) {
+    const previous = choice;
+    choice = next;
+    try {
+      localStorage.setItem(consentKey, choice);
+    } catch {
+      // The opt-out flag still stops collection on this page.
+    }
+    showSettings(false);
+    settings.focus();
+    if (choice === 'granted' && previous !== 'granted') loadAnalytics();
+    if (choice === 'denied') {
+      window[disableKey] = true;
+      if (tagLoaded) gtag('consent', 'update', denied);
+    }
+  }
+
+  settings.addEventListener('click', () => {
+    showSettings(panel.hidden);
+    if (!panel.hidden) allow.focus();
+  });
+  allow.addEventListener('click', () => saveChoice('granted'));
+  refuse.addEventListener('click', () => saveChoice('denied'));
+  showSettings(choice !== 'granted' && choice !== 'denied');
+  if (choice === 'granted') loadAnalytics();
+})();
