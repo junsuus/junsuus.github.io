@@ -63,3 +63,53 @@
   }));
   document.body.append(beacon);
 })();
+
+(() => {
+  if (location.hostname !== 'junsuus.github.io') return;
+
+  const endpoint = 'https://portfolio-events.junsuus-portfolio.workers.dev/event';
+
+  function recordEvent(event) {
+    fetch(endpoint, {
+      method: 'POST',
+      body: event,
+      credentials: 'omit',
+      keepalive: true,
+      referrerPolicy: 'no-referrer'
+    }).catch(() => {
+      // Analytics should never block navigation or opening a file.
+    });
+  }
+
+  const shareSource = new URLSearchParams(location.search).get('via');
+  if (shareSource === 'resume' || shareSource === 'application') {
+    const key = 'portfolio-share-' + shareSource;
+    try {
+      if (!sessionStorage.getItem(key)) {
+        sessionStorage.setItem(key, '1');
+        recordEvent(shareSource);
+      }
+    } catch {
+      recordEvent(shareSource);
+    }
+  }
+
+  function recordLink(event) {
+    if (event.type === 'auxclick' && event.button !== 1) return;
+    const link = event.target instanceof Element && event.target.closest('a[href]');
+    if (!link) return;
+
+    const destination = new URL(link.href);
+    if (destination.protocol === 'mailto:') recordEvent('email');
+    else if (destination.hostname === 'github.com') recordEvent('github');
+    else if (/\.pdf$/i.test(destination.pathname)) recordEvent('pdf');
+    else if (link.hasAttribute('download') ||
+        (destination.origin === location.origin && destination.pathname.startsWith('/assets/') &&
+          !/\.(?:html?|svg|png|jpe?g|webp|gif)$/i.test(destination.pathname))) {
+      recordEvent('file');
+    }
+  }
+
+  document.addEventListener('click', recordLink, { capture: true });
+  document.addEventListener('auxclick', recordLink, { capture: true });
+})();
