@@ -61,14 +61,16 @@
   const isEnglish = document.documentElement.lang === 'en';
   const copy = isEnglish ? {
     settings: 'Analytics preferences',
-    notice: 'With your permission, this site uses Google Analytics to measure visits and where they come from. Google Signals can report aggregated age ranges and gender using site analytics cookies and Google identifiers. You can change your choice here at any time.',
+    notice: 'With your permission, Google Analytics uses site analytics cookies to measure visits and referral sources. Google Signals may use Google cookies or identifiers to associate visit data with your signed-in Google Account for aggregate age and gender reporting. You can withdraw permission here at any time.',
     privacy: 'How Google uses this data',
+    activity: 'View or delete linked activity',
     allow: 'Allow analytics',
     refuse: 'Decline analytics'
   } : {
     settings: '방문 통계 설정',
-    notice: '동의하시면 Google Analytics로 방문과 유입 경로를 집계합니다. Google 신호 데이터는 이 사이트의 분석 쿠키와 Google 식별자를 사용해 연령대·성별을 집계할 수 있습니다. 이 설정에서 언제든 동의를 변경할 수 있습니다.',
+    notice: '동의하시면 Google Analytics가 이 사이트의 분석 쿠키를 사용해 방문과 유입 경로를 집계합니다. Google 신호 데이터는 Google 쿠키 또는 식별자를 사용해 방문 데이터를 로그인한 Google 계정 정보와 연결하여 연령대·성별을 집계할 수 있습니다. 이 설정에서 언제든 동의를 철회할 수 있습니다.',
     privacy: 'Google의 데이터 사용 안내',
+    activity: '연결된 활동 조회·삭제',
     allow: '통계 수집 허용',
     refuse: '통계 수집 거부'
   };
@@ -105,6 +107,9 @@
   privacy.target = '_blank';
   privacy.rel = 'noopener noreferrer';
   privacy.textContent = copy.privacy;
+  const activity = privacy.cloneNode(false);
+  activity.href = 'https://myactivity.google.com/myactivity';
+  activity.textContent = copy.activity;
   const actions = document.createElement('div');
   actions.style.cssText = 'display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem;';
   const allow = document.createElement('button');
@@ -115,7 +120,7 @@
     button.style.cssText = 'font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.25rem;padding:.3rem .55rem;cursor:pointer;';
   }
   actions.append(allow, refuse);
-  panel.append(notice, privacy, actions);
+  panel.append(notice, privacy, ' · ', activity, actions);
   document.body.append(panel);
 
   function showSettings(visible) {
