@@ -98,8 +98,8 @@ const portfolioEntries = {
     },
     "dsc-ai": {
       "title": "DSC 공유대학 생성형 AI 분석 경진대회",
-      "meta": "2025.01.13 · 최우수상 · DSC 공유대학",
-      "body": "<p class=\"meta\">2025.01.13 · 최우수상 · DSC 공유대학</p><p>Python·Power BI로 대전시 교통약자 이동 수요를 분석했습니다. 서구의 장애인 인구 집중도 28.63%와 콜택시 약 714대 증차 필요성을 분석 결과로 제시하고, 차고지 입지와 저상버스 노선을 제안했습니다.</p>",
+      "meta": "최우수상 · 팀 8bit · DSC 공유대학 · 상장 2025.01.24",
+      "body": "<p class=\"meta\">최우수상 · 팀 8bit · DSC 공유대학 · 상장 2025.01.24</p><p>Python·Power BI로 대전시 교통약자 이동 수요를 분석했습니다. 서구의 장애인 인구 집중도 28.63%와 콜택시 약 714대 증차 필요성을 분석 결과로 제시하고, 차고지 입지와 저상버스 노선을 제안했습니다.</p>",
       "category": "awards"
     },
     "mobility-big-data": {
@@ -886,8 +886,8 @@ const portfolioEntries = {
     },
     "dsc-ai": {
       "title": "DSC Shared University Generative AI Analysis Competition",
-      "meta": "Jan 13, 2025 · Top Prize · DSC Shared University",
-      "body": "<p class=\"meta\">Jan 13, 2025 · Top Prize · DSC Shared University</p><p>Analyzed accessible transport demand in Daejeon using Python and Power BI. The analysis found 28.63% of the population with disabilities in Seo-gu and estimated a need for about 714 more accessible taxis. Proposed depot locations and low-floor bus routes.</p>",
+      "meta": "Top Prize · Team 8bit · DSC Shared University · Certificate dated Jan 24, 2025",
+      "body": "<p class=\"meta\">Top Prize · Team 8bit · DSC Shared University · Certificate dated Jan 24, 2025</p><p>Analyzed accessible transport demand in Daejeon using Python and Power BI. The analysis found 28.63% of the population with disabilities in Seo-gu and estimated a need for about 714 more accessible taxis. Proposed depot locations and low-floor bus routes.</p>",
       "category": "awards"
     },
     "mobility-big-data": {

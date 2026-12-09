@@ -24,6 +24,10 @@ const portfolioAttachments = {
   'certificate-4': [
     { file: 'assets/dsac-programmer.png', type: 'image', ko: 'DSAC 3급(프로그래머) 자격취득 내역서 (개인정보 가림)', en: 'DSAC Level 3 (Programmer) qualification record (personal details redacted)' }
   ],
+  "dsc-ai": [
+    { file: "assets/dsc-ai-certificate.png", type: "image", ko: "팀 8bit 최우수상 상장", en: "Team 8bit award certificate" },
+    { file: "assets/dsc-ai-award-photo.jpg", type: "image", ko: "DSC 공유대학 생성형 AI 분석 경진대회 수상 사진", en: "DSC Generative AI Analysis Competition award photo" }
+  ],
   "capstone": [
     { file: "assets/capstone-2025-award.jpg", type: 'image', ko: "기업연계형 캡스톤디자인 경진대회 최우수상 상장", en: "Industry-Linked Capstone Design Competition award certificate" }
   ],
