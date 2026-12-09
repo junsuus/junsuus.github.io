@@ -13,6 +13,15 @@ const portfolioAttachments = {
   'apte-2026': [
     { file: 'assets/apte-2026-submitted-abstract.pdf', ko: 'APTE 2026 제출 초록 PDF (연락처 가림)', en: 'APTE 2026 submitted abstract PDF (contact email redacted)' }
   ],
+  'ksae-2026': [
+    { file: 'assets/ksae-2026-vehicle-damage-manuscript.pdf', ko: 'KSAE 2026 학술대회 논문 저자 원고 PDF (이메일 가림)', en: 'KSAE 2026 conference paper, author manuscript PDF (email redacted)' }
+  ],
+  'kics-vision-lidar': [
+    { file: 'assets/kics-2026-vision-lidar-paper.pdf', ko: 'KICS 2026 논문 PDF · Vision-LiDAR 융합 자율주행 (이메일 가림)', en: 'KICS 2026 paper PDF: Vision-LiDAR autonomous driving (emails redacted)' }
+  ],
+  'kics-active-suspension': [
+    { file: 'assets/kics-2026-active-suspension-paper.pdf', ko: 'KICS 2026 논문 PDF · 능동현가장치 AMR (이메일 가림)', en: 'KICS 2026 paper PDF: Active-suspension AMR (emails redacted)' }
+  ],
   'certificate-1': [
     { file: 'assets/aws-ai-practitioner.png', type: 'image', ko: 'AWS Certified AI Practitioner 자격증 (검증번호 가림)', en: 'AWS Certified AI Practitioner certificate (validation number redacted)' }
   ],
