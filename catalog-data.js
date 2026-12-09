@@ -201,7 +201,7 @@ const portfolioEntries = {
     "activity-group-1-7": {
       "title": "싱가포르 창업 교류",
       "meta": "싱가포르 · 2024.01.08–01.12",
-      "body": "<article class=\"row\"><h3>싱가포르 창업 교류</h3><p class=\"meta\">싱가포르 · 2024.01.08–01.12</p><p>대전권 창업아이디어 공모전 수상으로 대학연합 대표단에 선발됐습니다. SMI·싱가포르경영대(SMU) 현지 교류에서 기존 긴급차량 우선신호망을 활용한 보행 안전 아이디어를 영어로 피칭하고, 한남대·대전대·충남대와 SMU 간 창업 교류 MOU 체결에 기여했습니다.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">싱가포르 창업 교류 관련 기사 보기</a></p></article>",
+      "body": "<article class=\"row\"><h3>싱가포르 창업 교류</h3><p class=\"meta\">싱가포르 · 2024.01.08–01.12</p><p>대전권 창업아이디어 공모전 수상으로 대학연합 대표단에 선발됐습니다. SMI·싱가포르경영대(SMU) 현지 교류에서 기존 긴급차량 우선신호망을 활용한 보행 안전 아이디어를 영어로 발표했습니다. 프로그램 기간 중 한남대 LINC3.0사업단은 싱가포르 SMI, 대전대, 충남대와 산학연 협력 업무협약을 체결했습니다.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">싱가포르 창업 교류 관련 기사 보기</a></p></article>",
       "category": "activities"
     },
     "activity-group-1-8": {
@@ -989,7 +989,7 @@ const portfolioEntries = {
     "activity-group-1-7": {
       "title": "Singapore Startup Exchange",
       "meta": "Singapore · Jan 8–12, 2024",
-      "body": "<article class=\"row\"><h3>Singapore Startup Exchange</h3><p class=\"meta\">Singapore · Jan 8–12, 2024</p><p>Selected for a university delegation after winning at the Daejeon startup ideas competition. Pitched in English at SMI and Singapore Management University (SMU) on pedestrian safety using existing emergency vehicle signal priority infrastructure. Contributed to a startup exchange MOU between Hannam, Daejeon, and Chungnam National universities and SMU.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">Read the news article about the Singapore exchange (Korean)</a></p></article>",
+      "body": "<article class=\"row\"><h3>Singapore Startup Exchange</h3><p class=\"meta\">Singapore · Jan 8–12, 2024</p><p>Selected for a university delegation after winning at the Daejeon startup ideas competition. Pitched in English at SMI and Singapore Management University (SMU) on pedestrian safety using existing emergency vehicle signal priority infrastructure. During the program, Hannam University’s LINC 3.0 team signed a cooperation agreement with Singapore’s SMI, Daejeon University, and Chungnam National University.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">Read the news article about the Singapore exchange (Korean)</a></p></article>",
       "category": "activities"
     },
     "activity-group-1-8": {
