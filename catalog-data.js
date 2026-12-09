@@ -91,9 +91,9 @@ const portfolioEntries = {
       "category": "awards"
     },
     "capstone": {
-      "title": "기업연계형 캡스톤 디자인 경진대회",
-      "meta": "2025.11.26 · 최우수상 · 고려대학교 세종 SW중심사업단",
-      "body": "<p class=\"meta\">2025.11.26 · 최우수상 · 고려대학교 세종 SW중심사업단</p><p>CarPick의 손상 분할·수리비 예측 파이프라인과 모바일 웹 데모로 수상했습니다.</p>",
+      "title": "2025-2학기 기업연계형 캡스톤디자인 경진대회",
+      "meta": "2025.11.26 · 최우수상 · 세종SW중심대학사업단",
+      "body": "<p class=\"meta\">2025.11.26 · 최우수상 · 세종SW중심대학사업단</p><p>CarPick의 손상 분할·수리비 예측 파이프라인과 모바일 웹 데모로 수상했습니다.</p>",
       "category": "awards"
     },
     "dsc-ai": {
@@ -115,9 +115,9 @@ const portfolioEntries = {
       "category": "awards"
     },
     "mobility-driving": {
-      "title": "2024 미래모빌리티 자율주행 경진대회",
-      "meta": "2024.12.11 · 우수상(2위) · 고려대학교 세종캠퍼스 대학혁신사업단",
-      "body": "<p class=\"meta\">2024.12.11 · 우수상(2위) · 고려대학교 세종캠퍼스 대학혁신사업단</p><p>WEGO LIMO에서 2D LiDAR 지도를 만들고 카메라 신호등·QR 인식 결과에 따라 YAML 웨이포인트를 선택해 주차까지 완주했습니다.</p>",
+      "title": "2024 미래모 자율주행 경진대회 lite",
+      "meta": "2024.12.06 · 최우수상(2등) · 팀 123",
+      "body": "<p class=\"meta\">2024.12.06 · 최우수상(2등) · 팀 123</p><p>팀 123의 일원으로 출전해 최우수상(2등)을 받았습니다.</p><p>WEGO LIMO에서 2D LiDAR 지도를 만들고 카메라 신호등·QR 인식 결과에 따라 YAML 웨이포인트를 선택해 주차까지 완주했습니다.</p><p><a href=\"https://gup.korea.ac.kr/bbs/am/610/254139/artclView.do\">미래모빌리티학과 공식 심사결과 (2024.12.11)</a></p>",
       "category": "awards"
     },
     "mobility-hub": {
@@ -145,7 +145,7 @@ const portfolioEntries = {
       "category": "awards"
     },
     "daejeon-startup": {
-      "title": "대전지역사회 문제해결형 창업아이디어 공모전",
+      "title": "2023년 대전 지역사회 문제해결형 창업 아이디어 경진대회",
       "meta": "2023.11.21 · 우수상 · 대전권 대학연합 산학협력 협의체",
       "body": "<p class=\"meta\">2023.11.21 · 우수상 · 대전권 대학연합 산학협력 협의체</p><p>Cozy Link를 기획해 스마트폰 GPS와 교통신호기를 연동하고 고령 보행자의 속도에 맞춰 횡단 시간을 연장하는 방식을 제안했습니다.</p>",
       "category": "awards"
@@ -201,7 +201,7 @@ const portfolioEntries = {
     "activity-group-1-7": {
       "title": "싱가포르 창업 교류",
       "meta": "싱가포르 · 2024.01.08–01.12",
-      "body": "<article class=\"row\"><h3>싱가포르 창업 교류</h3><p class=\"meta\">싱가포르 · 2024.01.08–01.12</p><p>대전권 창업아이디어 공모전 수상으로 대학연합 대표단에 선발됐습니다. SMI·싱가포르경영대(SMU) 현지 교류에서 기존 긴급차량 우선신호망을 활용한 보행 안전 아이디어를 영어로 피칭하고, 한남대·대전대·충남대와 SMU 간 창업 교류 MOU 체결에 기여했습니다.</p></article>",
+      "body": "<article class=\"row\"><h3>싱가포르 창업 교류</h3><p class=\"meta\">싱가포르 · 2024.01.08–01.12</p><p>대전권 창업아이디어 공모전 수상으로 대학연합 대표단에 선발됐습니다. SMI·싱가포르경영대(SMU) 현지 교류에서 기존 긴급차량 우선신호망을 활용한 보행 안전 아이디어를 영어로 피칭하고, 한남대·대전대·충남대와 SMU 간 창업 교류 MOU 체결에 기여했습니다.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">싱가포르 창업 교류 관련 기사 보기</a></p></article>",
       "category": "activities"
     },
     "activity-group-1-8": {
@@ -879,7 +879,7 @@ const portfolioEntries = {
       "category": "awards"
     },
     "capstone": {
-      "title": "Industry-Linked Capstone Design Competition",
+      "title": "Fall 2025 Industry-Linked Capstone Design Competition",
       "meta": "Nov 26, 2025 · Top Prize · Korea University Sejong SW-Centered University Program",
       "body": "<p class=\"meta\">Nov 26, 2025 · Top Prize · Korea University Sejong SW-Centered University Program</p><p>Recognized for CarPick’s damage segmentation, repair estimation pipeline, and mobile web demo.</p>",
       "category": "awards"
@@ -903,9 +903,9 @@ const portfolioEntries = {
       "category": "awards"
     },
     "mobility-driving": {
-      "title": "2024 Future Mobility Autonomous Driving Competition",
-      "meta": "Dec 11, 2024 · Excellence Award (Second Place) · Korea University Sejong Campus University Innovation Program",
-      "body": "<p class=\"meta\">Dec 11, 2024 · Excellence Award (Second Place) · Korea University Sejong Campus University Innovation Program</p><p>Mapped the course with 2D LiDAR on WEGO LIMO and selected YAML waypoints using signal and QR detection. Completed the run through final parking.</p>",
+      "title": "2024 Future Mobility Autonomous Driving Competition Lite",
+      "meta": "Dec 6, 2024 · Second Place (최우수상) · Team 123",
+      "body": "<p class=\"meta\">Dec 6, 2024 · Second Place (최우수상) · Team 123</p><p>Competed as a member of Team 123, which placed second.</p><p>Mapped the course with 2D LiDAR on WEGO LIMO and selected YAML waypoints using signal and QR detection. Completed the run through final parking.</p><p><a href=\"https://gup.korea.ac.kr/bbs/am/610/254139/artclView.do\">Official department results (Dec 11, 2024, in Korean)</a></p>",
       "category": "awards"
     },
     "mobility-hub": {
@@ -933,7 +933,7 @@ const portfolioEntries = {
       "category": "awards"
     },
     "daejeon-startup": {
-      "title": "Daejeon Community Problem-Solving Startup Ideas Competition",
+      "title": "2023 Daejeon Community Problem-Solving Startup Ideas Competition",
       "meta": "Nov 21, 2023 · Excellence Award · Daejeon Regional University–Industry Council",
       "body": "<p class=\"meta\">Nov 21, 2023 · Excellence Award · Daejeon Regional University–Industry Council</p><p>Proposed Cozy Link, which connects smartphone GPS and traffic signals to extend pedestrian crossing time based on older pedestrians’ walking speeds.</p>",
       "category": "awards"
@@ -989,7 +989,7 @@ const portfolioEntries = {
     "activity-group-1-7": {
       "title": "Singapore Startup Exchange",
       "meta": "Singapore · Jan 8–12, 2024",
-      "body": "<article class=\"row\"><h3>Singapore Startup Exchange</h3><p class=\"meta\">Singapore · Jan 8–12, 2024</p><p>Selected for a university delegation after winning at the Daejeon startup ideas competition. Pitched in English at SMI and Singapore Management University (SMU) on pedestrian safety using existing emergency vehicle signal priority infrastructure. Contributed to a startup exchange MOU between Hannam, Daejeon, and Chungnam National universities and SMU.</p></article>",
+      "body": "<article class=\"row\"><h3>Singapore Startup Exchange</h3><p class=\"meta\">Singapore · Jan 8–12, 2024</p><p>Selected for a university delegation after winning at the Daejeon startup ideas competition. Pitched in English at SMI and Singapore Management University (SMU) on pedestrian safety using existing emergency vehicle signal priority infrastructure. Contributed to a startup exchange MOU between Hannam, Daejeon, and Chungnam National universities and SMU.</p><p><a href=\"https://www.civilreporter.co.kr/news/articleView.html?idxno=316635\">Read the news article about the Singapore exchange (Korean)</a></p></article>",
       "category": "activities"
     },
     "activity-group-1-8": {

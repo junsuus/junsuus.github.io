@@ -23,5 +23,26 @@ const portfolioAttachments = {
   ],
   'certificate-4': [
     { file: 'assets/dsac-programmer.png', type: 'image', ko: 'DSAC 3급(프로그래머) 자격취득 내역서 (개인정보 가림)', en: 'DSAC Level 3 (Programmer) qualification record (personal details redacted)' }
+  ],
+  "capstone": [
+    { file: "assets/capstone-2025-award.jpg", type: 'image', ko: "기업연계형 캡스톤디자인 경진대회 최우수상 상장", en: "Industry-Linked Capstone Design Competition award certificate" }
+  ],
+  "mobility-driving": [
+    { file: "assets/mobility-driving-lite-results.png", type: 'image', ko: "미래모 자율주행 경진대회 lite 심사결과 · 팀 123 최우수상(2등)", en: "Autonomous Driving Competition Lite results · Team 123, second place" }
+  ],
+  "mobility-hub": [
+    { file: "assets/mobility-hub-award.jpg", type: 'image', ko: "미래모빌리티 허브 아이디어 공모전 우수상 사진", en: "Future Mobility Hub Ideas Competition award photo" }
+  ],
+  "mobility-research": [
+    { file: "assets/mobility-research-award.jpg", type: 'image', ko: "미래모빌리티 리서치 아이디어 공모전 최우수상 사진", en: "Future Mobility Research Ideas Competition award photo" }
+  ],
+  "onestop-award": [
+    { file: "assets/hannam-onestop-award.jpg", type: 'image', ko: "One-Stop 한남커리어 내비게이션 로드맵 공모전 우수상 상장", en: "One-Stop Hannam Career Navigation Roadmap Competition award certificate" }
+  ],
+  "daejeon-startup": [
+    { file: "assets/daejeon-startup-award.jpg", type: 'image', ko: "대전 지역사회 문제해결형 창업 아이디어 경진대회 우수상 상장", en: "Daejeon Community Problem-Solving Startup Ideas Competition award certificate" }
+  ],
+  "activity-group-1-7": [
+    { file: "assets/singapore-startup-exchange.jpg", type: 'image', ko: "싱가포르 창업 교류 수료증 전달 사진", en: "Receiving a certificate during the Singapore Startup Exchange" }
   ]
 };
