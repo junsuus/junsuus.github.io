@@ -24,6 +24,16 @@ const portfolioAttachments = {
   'certificate-4': [
     { file: 'assets/dsac-programmer.png', type: 'image', ko: 'DSAC 3급(프로그래머) 자격취득 내역서 (개인정보 가림)', en: 'DSAC Level 3 (Programmer) qualification record (personal details redacted)' }
   ],
+  "activity-group-1-6": [
+    { file: "assets/hannam-monitoring-appointment.jpg", type: "image", ko: "제1기 한남 특성화 모니터링단 임명장 · 2023.11.10", en: "Hannam University Monitoring Group appointment letter · Nov 10, 2023" }
+  ],
+  "hannam-review": [
+    { file: "assets/hannam-monitoring-award.jpg", type: "image", ko: "한남 특성화 모니터링단 최우수상 상장 · 2024.02.06", en: "Hannam University Monitoring Group award certificate · Feb 6, 2024" }
+  ],
+  "skill-2": [
+    { file: "assets/isaac-sim-asset-browser.png", type: "image", ko: "NVIDIA Isaac Sim 4.5 · 에셋 라이브러리 탐색", en: "NVIDIA Isaac Sim 4.5 · Browsing the asset library" },
+    { file: "assets/isaac-sim-robot-scene.png", type: "image", ko: "NVIDIA Isaac Sim 4.5 · 가상 환경에 로봇 모델 배치", en: "NVIDIA Isaac Sim 4.5 · Robot models placed in a virtual scene" }
+  ],
   "dsc-ai": [
     { file: "assets/dsc-ai-certificate.png", type: "image", ko: "팀 8bit 최우수상 상장", en: "Team 8bit award certificate" },
     { file: "assets/dsc-ai-award-photo.jpg", type: "image", ko: "DSC 공유대학 생성형 AI 분석 경진대회 수상 사진", en: "DSC Generative AI Analysis Competition award photo" }
