@@ -747,25 +747,25 @@ const portfolioEntries = {
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
       "meta": "Amazon Web Services · 2025.12",
-      "body": "<ul><li>AWS Certified AI Practitioner · Amazon Web Services · 2025.12</li></ul>",
+      "body": "<ul><li>발급기관 · Amazon Web Services</li><li>발급일 · 2025.12.03</li><li>유효기간 만료일 · 2028.12.03</li></ul>",
       "category": "certifications"
     },
     "certificate-2": {
-      "title": "초경량비행장치 조종자",
-      "meta": "국토교통부 · 2025.02",
-      "body": "<ul><li>초경량비행장치 조종자 · 국토교통부 · 2025.02</li></ul>",
+      "title": "초경량비행장치 조종자 (무인멀티콥터 1종)",
+      "meta": "한국교통안전공단 · 2025.02",
+      "body": "<ul><li>한정사항 · 무인멀티콥터 1종</li><li>발급기관 · 한국교통안전공단 (국토교통부 위탁)</li><li>발급일 · 2025.02.14</li></ul>",
       "category": "certifications"
     },
     "certificate-3": {
       "title": "ADsP 데이터분석준전문가",
       "meta": "한국데이터산업진흥원 · 2024.09",
-      "body": "<ul><li>ADsP 데이터분석준전문가 · 한국데이터산업진흥원 · 2024.09</li></ul>",
+      "body": "<ul><li>발급기관 · 한국데이터산업진흥원</li><li>합격일 · 2024.09.06</li><li>유효기간 · 영구</li></ul>",
       "category": "certifications"
     },
     "certificate-4": {
       "title": "DSAC 3급(프로그래머)",
       "meta": "한국생산성본부 · 2024.06",
-      "body": "<ul><li>DSAC 3급(프로그래머) · 한국생산성본부 · 2024.06</li></ul>",
+      "body": "<ul><li>자격종목 · DSAC 데이터 사이언티스트 자격</li><li>취득 과목 · DSAC 3급(프로그래머)</li><li>발급기관 · 한국생산성본부</li><li>취득일 · 2024.06.10</li></ul>",
       "category": "certifications"
     },
     "certificate-5": {
@@ -1535,25 +1535,25 @@ const portfolioEntries = {
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
       "meta": "Amazon Web Services · 2025.12",
-      "body": "<ul><li>AWS Certified AI Practitioner · Amazon Web Services · 2025.12</li></ul>",
+      "body": "<ul><li>Issuer · Amazon Web Services</li><li>Issued Dec 3, 2025</li><li>Expires Dec 3, 2028</li></ul>",
       "category": "certifications"
     },
     "certificate-2": {
-      "title": "Ultralight Aircraft Operator",
-      "meta": "Ministry of Land, Infrastructure and Transport · Feb 2025",
-      "body": "<ul><li>Ultralight Aircraft Operator · Ministry of Land, Infrastructure and Transport · Feb 2025</li></ul>",
+      "title": "Ultralight Aircraft Pilot (Class 1 Unmanned Multicopter)",
+      "meta": "Korea Transportation Safety Authority · Feb 2025",
+      "body": "<ul><li>Rating · Class 1 Unmanned Multicopter</li><li>Issuer · Korea Transportation Safety Authority, on behalf of the Ministry of Land, Infrastructure and Transport</li><li>Issued Feb 14, 2025</li></ul>",
       "category": "certifications"
     },
     "certificate-3": {
       "title": "ADsP Associate Data Analytics Professional",
       "meta": "Korea Data Agency · Sep 2024",
-      "body": "<ul><li>ADsP Associate Data Analytics Professional · Korea Data Agency · Sep 2024</li></ul>",
+      "body": "<ul><li>Issuer · Korea Data Agency</li><li>Passed Sep 6, 2024</li><li>No expiration</li></ul>",
       "category": "certifications"
     },
     "certificate-4": {
       "title": "DSAC Level 3 (Programmer)",
       "meta": "Korea Productivity Center · Jun 2024",
-      "body": "<ul><li>DSAC Level 3 (Programmer) · Korea Productivity Center · Jun 2024</li></ul>",
+      "body": "<ul><li>Qualification · DSAC Data Scientist</li><li>Level 3 (Programmer)</li><li>Issuer · Korea Productivity Center</li><li>Earned Jun 10, 2024</li></ul>",
       "category": "certifications"
     },
     "certificate-5": {
