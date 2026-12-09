@@ -6,6 +6,12 @@
 //   { file: 'assets/carpick-award.pdf', ko: '상장 보기', en: 'View award certificate' }
 // ],
 const portfolioAttachments = {
+  'ait-2026': [
+    { file: 'assets/ait-2026-presentation-certificate.png', type: 'image', ko: 'AIT 2026 참가·발표 확인서 A26-063 (서명 가림)', en: 'AIT 2026 attendance and presentation certificate A26-063 (signature redacted)' }
+  ],
+  'apte-2026': [
+    { file: 'assets/apte-2026-submitted-abstract.pdf', ko: 'APTE 2026 제출 초록 PDF (연락처 가림)', en: 'APTE 2026 submitted abstract PDF (contact email redacted)' }
+  ],
   'certificate-1': [
     { file: 'assets/aws-ai-practitioner.png', type: 'image', ko: 'AWS Certified AI Practitioner 자격증 (검증번호 가림)', en: 'AWS Certified AI Practitioner certificate (validation number redacted)' }
   ],
