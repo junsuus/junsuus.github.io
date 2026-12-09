@@ -7,6 +7,7 @@
 // ],
 const portfolioAttachments = {
   'ait-2026': [
+    { file: 'assets/ait-2026-vehicle-damage-paper.pdf', ko: 'AIT 2026 학회 논문 PDF (교신저자 이메일 가림)', en: 'AIT 2026 conference paper PDF (corresponding author emails redacted)' },
     { file: 'assets/ait-2026-presentation-certificate.png', type: 'image', ko: 'AIT 2026 참가·발표 확인서 A26-063 (서명 가림)', en: 'AIT 2026 attendance and presentation certificate A26-063 (signature redacted)' }
   ],
   'apte-2026': [
