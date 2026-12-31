@@ -22,6 +22,9 @@ const portfolioAttachments = {
   'kics-active-suspension': [
     { file: 'assets/kics-2026-active-suspension-paper.pdf', ko: 'KICS 2026 논문 PDF · 능동현가장치 AMR (이메일 가림)', en: 'KICS 2026 paper PDF: Active-suspension AMR (emails redacted)' }
   ],
+  'certificate-ai-pot': [
+    { file: 'assets/ai-pot-level-1.png', type: 'image', ko: 'AI-POT 1급 자격취득 내역서 (개인정보 가림)', en: 'AI-POT Level 1 qualification record (personal details redacted)' }
+  ],
   'certificate-1': [
     { file: 'assets/aws-ai-practitioner.png', type: 'image', ko: 'AWS Certified AI Practitioner 자격증 (검증번호 가림)', en: 'AWS Certified AI Practitioner certificate (validation number redacted)' }
   ],

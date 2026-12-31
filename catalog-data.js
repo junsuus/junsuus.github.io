@@ -744,6 +744,12 @@ const portfolioEntries = {
       "body": "<article class=\"row\"><h3>외국어</h3><p class=\"meta\">영어 · 일본어</p><p>TOEIC Speaking Intermediate Mid 3(IM3), 130/200점 (2026.09.03 응시). 일본어 회화·독해 Basic, 작문 Beginner.</p></article>",
       "category": "skills"
     },
+    "certificate-ai-pot": {
+      "title": "AI-POT(AI프롬프트활용능력) 1급",
+      "meta": "한국생산성본부 · 2026.12.31",
+      "body": "<ul><li>자격종목 · AI-POT(AI프롬프트활용능력)</li><li>취득 등급 · 1급</li><li>발급기관 · 한국생산성본부(KPC)</li><li>취득일 · 2026.12.31</li></ul>",
+      "category": "certifications"
+    },
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
       "meta": "Amazon Web Services · 2025.12",
@@ -1531,6 +1537,12 @@ const portfolioEntries = {
       "meta": "English and Japanese",
       "body": "<article class=\"row\"><h3>Languages</h3><p class=\"meta\">English and Japanese</p><p>TOEIC Speaking IM3, 130/200 (Sep 3, 2026). Japanese: basic conversation and reading, beginner writing.</p></article>",
       "category": "skills"
+    },
+    "certificate-ai-pot": {
+      "title": "AI-POT Level 1 (AI Prompt Proficiency)",
+      "meta": "Korea Productivity Center · Dec 31, 2026",
+      "body": "<ul><li>Qualification · AI-POT (AI Prompt Proficiency)</li><li>Level · 1</li><li>Issuer · Korea Productivity Center (KPC)</li><li>Earned Dec 31, 2026</li></ul>",
+      "category": "certifications"
     },
     "certificate-1": {
       "title": "AWS Certified AI Practitioner",
