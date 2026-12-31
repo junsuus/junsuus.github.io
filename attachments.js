@@ -22,6 +22,12 @@ const portfolioAttachments = {
   'kics-active-suspension': [
     { file: 'assets/kics-2026-active-suspension-paper.pdf', ko: 'KICS 2026 논문 PDF · 능동현가장치 AMR (이메일 가림)', en: 'KICS 2026 paper PDF: Active-suspension AMR (emails redacted)' }
   ],
+  'certificate-6': [
+    { file: 'assets/nvidia-fundamentals-certificate.png', type: 'image', ko: 'NVIDIA 딥러닝의 기초 인증서', en: 'NVIDIA Fundamentals of Deep Learning Certificate of Competency' }
+  ],
+  'certificate-7': [
+    { file: 'assets/nvidia-transformers-certificate.png', type: 'image', ko: 'NVIDIA 트랜스포머 기반 자연어 처리 애플리케이션 구축 인증서', en: 'NVIDIA Building Transformer-Based Natural Language Processing Applications Certificate of Competency' }
+  ],
   'certificate-ai-pot': [
     { file: 'assets/ai-pot-level-1.png', type: 'image', ko: 'AI-POT 1급 자격취득 내역서 (개인정보 가림)', en: 'AI-POT Level 1 qualification record (personal details redacted)' }
   ],
